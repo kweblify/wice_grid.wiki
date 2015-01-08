@@ -1,7 +1,5 @@
 # Old blog posts about WiceGrid
 
-# Blog Archive
-
 ## 2013
 
 * [WiceGrid Version 3.4.0](https://draft.sx/470ae3fab4e7b4d20e42)
