@@ -1,4 +1,4 @@
-# Olf blog posts about WiceGrid
+# Old blog posts about WiceGrid
 
 ## 2013
 
