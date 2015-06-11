@@ -29,7 +29,7 @@ app/views/ahera/_materials_grid.html.erb:1:in
 [cut]
 ```
 
-* Please always check your JS console. If there is an error there, please copy-paste into your bug report.
+* Please always check your JS console. If there is an error there, please copy-paste it into your bug report.
 
 If this is a server side issue
 * Attach your `initialize_grid` call code
