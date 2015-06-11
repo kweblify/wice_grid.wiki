@@ -35,7 +35,7 @@ If this is a server side issue
 * Attach your `initialize_grid` call code
 * Attach relevant view helper code `<%= grid() do end %>`
 
-When adding code and stacktraces, **ALWAYS** use github Markdown: https://guides.github.com/features/mastering-markdown/ . Github provides preview functionality for issues. use it.
+When adding code and stacktraces, **ALWAYS** use github Markdown: https://guides.github.com/features/mastering-markdown/ . Github provides preview functionality for issues. Use it.
 
 When adding Ruby or HTML or CSS code, make sure you specify type of the code attached so that github highlights it correctly.
 
