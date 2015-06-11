@@ -4,7 +4,7 @@
 * Version of Rails
 * Version of your browser(s)
 
-If there is an error
+If there is an error:
 * A stacktrace of the error. A stacktrace is **NOT** a screenshot of your browser error page. You can always find it in your logs. A stacktrace looks like this:
 
 ```
