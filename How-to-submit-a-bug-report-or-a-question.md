@@ -39,4 +39,4 @@ When adding code and stacktraces, **ALWAYS** use github Markdown: https://guides
 
 When adding Ruby or HTML or CSS code, make sure you specify type of the code attached so that github highlights it correctly.
 
-If your are not ready to spend a minute and correctly format your bug report or a question making it easier for me to help you, then I don't think I am willing to spend my time helping you.
+If your are not ready to spend a minute and correctly format your bug report or a question making it easier for me to read it, then I don't think I am willing to spend my time helping you.
